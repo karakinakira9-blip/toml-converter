@@ -1,0 +1,9 @@
+title = "Demo schedule"
+
+[Wednesday]
+lesson_1_time = "10:00"
+lesson_1_subject = "Программирование"
+
+[Saturday]
+lesson_1_time = "12:00"
+lesson_1_subject = "Базы данных"
